@@ -1,1 +1,1 @@
-Welcome to the reversing-snippets wiki!
+This wiki will reference code snippets in the Code section of this repository and provide explanations on how to understand those code snippets.
