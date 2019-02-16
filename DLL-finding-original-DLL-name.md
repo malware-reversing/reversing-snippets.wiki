@@ -8,8 +8,8 @@ Sometimes we have a DLL, either the original DLL or an unpacked DLL in memory. T
 # Using CFF Explorer
 Export Directory > Click on Function Name EvilEntry > See Name Ordinal = 0x00010ee0
 
-# PE Bear
+# Using PE Bear
 Exports > Name = Evil.dll
 
-# PPEE
+# Using PPEE
 DIRECTORY_ENTRY_EXPORT > Dll Name = Evil.dll
