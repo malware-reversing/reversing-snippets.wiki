@@ -1,0 +1,5 @@
+# Decompiler mistaking number of function arguments
+[igfx.exe](https://github.com/malware-reversing/reversing-snippets/blob/master/c/proxy/fastcash)
+1. When we look at the curl_setopt function (which I renamed from an unknown function), we would realize that curl_setopt function for CURLOPT_PROXYAUTH is supposed to take in three arguments, but the decompiler has recognized only two.
+2. Looking at curl_setopt, the problem is that the function takes in a variable number of arguments - two or more. This means it is impossible for the decompiler to know for sure the exact number of arguments used.
+3. Looking at the disassembly, in between the last call and this "call curl_setopt", we see that the registers rcx (x64 argument #1), edx (x64 argument #2), are modified, but r8 (x64 argument #3) is not modified. However, r8 was modified before the previous call. This is where the mistake in the decompiler comes from.
