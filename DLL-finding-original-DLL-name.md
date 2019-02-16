@@ -3,7 +3,7 @@
 Hex Editor
 Offset 00010EE0: "\0\0Evil.dll\0EvilEntry"
 
-Sometimes you have a DLL, either the original DLL or an unpacked DLL in memory. The filename you have usually does not matter, but we can actually retrieve the original DLL name created by the author and the original function name via the PE exports section.
+Sometimes we have a DLL, either the original DLL or an unpacked DLL in memory. The filename we have usually does not matter, but we can actually retrieve the original DLL name created by the author and the original function name via the PE exports section.
 
 # Using CFF Explorer
 Export Directory > Click on Function Name EvilEntry > See Name Ordinal = 0x00010ee0
